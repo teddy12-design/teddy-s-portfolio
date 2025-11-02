@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Developer Portfolio | Freelance Full-Stack</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font and a sleek dark theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#ebf6fa', // Indigo
+                        'secondary': '#', // lightdark
+                        'background': '#0c0f14', // Navy Blue/Slate
+                        'text-light': '#de9012', // Light Gray
+                        'text-mute': '#53a4a6', // Muted Gray
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Use Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom scroll behavior for navigation */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Gradient text effect for the name */
+        .gradient-text {
+            background-image: linear-gradient(to right, #549276, #10B981, #3B82F6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+        }
+
+        /* Custom scrollbar for better aesthetics */
+        body::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        body::-webkit-scrollbar-track {
+            background: #3b351d;
+        }
+
+        body::-webkit-scrollbar-thumb {
+            background-color: #463e1f;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+
+<body class="bg-background text-text-light font-sans antialiased">
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-background/95 backdrop-blur-sm shadow-lg border-b border-secondary/50">
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Name: Adjusted to apply gradient correctly -->
+                <a href="#home" class="text-2xl font-extrabold tracking-tight">
+                    Tewodros <span class="gradient-text">Hulgizie</span>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home"
+                        class="text-text-mute hover:text-primary transition duration-300 font-medium">Home</a>
+                    <a href="#projects"
+                        class="text-text-mute hover:text-primary transition duration-300 font-medium">Projects</a>
+                    <a href="#skills"
+                        class="text-text-mute hover:text-primary transition duration-300 font-medium">Skills</a>
+                    <a href="#contact"
+                        class="text-text-mute hover:text-primary transition duration-300 font-medium">Contact</a>
+                </nav>
+                
+
+                <!-- Mobile Menu Button (Hamburger) -->
+                <button id="mobile-menu-button"
+                    class="md:hidden p-2 rounded-md text-text-light hover:bg-secondary focus:outline-none focus:ring-2 focus:ring-primary">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                          
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-background border-t border-secondary">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-text-light hover:bg-secondary">Home</a>
+                <a href="#projects"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-text-light hover:bg-secondary">Projects</a>
+                <a href="#skills"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-text-light hover:bg-secondary">Skills</a>
+                <a href="#contact"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-text-light hover:bg-secondary">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto">
+          
+        <!-- Hero Section -->
+           
+       <section id="home" class="relative"> <div class="h-64 bg-gray-700 bg-cover bg-center" 
+         
+         style="background-image: url('ta.jpg');">
+    </div>
+
+    <div class="absolute left-10 -bottom-20 z-10"> 
+          
+        <img src="te.jpg" alt="Profile Photo of Teddy" 
+             class="rounded-full w-40 h-40 object-cover border-4 border-white shadow-xl">
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-24 pb-12 px-4 sm:px-6 lg:px-8"> 
+       
+        <p class="text-primary text-lg font-semibold mb-2 tracking-wider uppercase">Hello, I'm Teddy/Berta</p>
+        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-4">
+            Full-Stack Developer, <span class="gradient-text">Freelancer</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-text-mute mb-8">
+            I build powerful, scalable, and responsive web applications from front to back. Let's create something amazing together.
+        </p>
+    </div>
+</section>
+
+
+
+                </div>
+        </section>
+
+        <!-- --- Projects Section (Unchanged) --- -->
+        <section id="projects" class="py-16 px-4 sm:px-6 lg:px-8 border-t border-secondary">
+            <h2 class="text-4xl font-bold text-center mb-12">Featured Projects</h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Project Card 1: E-commerce Platform -->
+                <div
+                    class="bg-secondary rounded-xl shadow-2xl overflow-hidden hover:shadow-primary/30 transition duration-500 transform hover:-translate-y-1">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-primary">Microservice E-commerce</h3>
+                        <p class="text-text-mute mb-4">A high-availability platform built with Node.js, React, and
+                            managed through Docker containers.</p>
+                        <ul class="flex flex-wrap gap-2 text-sm">
+                            <li class="bg-background border border-primary text-primary px-3 py-1 rounded-full">React
+                            </li>
+                            <li class="bg-background border border-primary text-primary px-3 py-1 rounded-full">Node.js
+                            </li>
+                            <li class="bg-background border border-primary text-primary px-3 py-1 rounded-full">MongoDB
+                            </li>
+                            <li class="bg-background border border-primary text-primary px-3 py-1 rounded-full">Docker
+                            </li>
+                        </ul>
+                       
+                    </div>
+                </div>
+
+                <!-- Project Card 2: Real-time Chat App -->
+                <div
+                    class="bg-secondary rounded-xl shadow-2xl overflow-hidden hover:shadow-primary/30 transition duration-500 transform hover:-translate-y-1">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-primary">Real-time Chat App</h3>
+                        <p class="text-text-mute mb-4">Low-latency communication application using WebSockets for
+                            instant messaging between users.</p>
+                        <ul class="flex flex-wrap gap-2 text-sm">
+                            <li class="bg-background border border-primary text-primary px-3 py-1 rounded-full">Vue.js
+                            </li>
+                            <li class="bg-background border border-primary text-primary px-3 py-1 rounded-full">
+                                Socket.io</li>
+                            <li class="bg-background border border-primary text-primary px-3 py-1 rounded-full">Express
+                            </li>
+                        </ul>
+                       
+                    </div>
+                </div>
+
+                <!-- Project Card 3: Data Dashboard -->
+                <div
+                    class="bg-secondary rounded-xl shadow-2xl overflow-hidden hover:shadow-primary/30 transition duration-500 transform hover:-translate-y-1">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-primary">Analytics Dashboard</h3>
+                        <p class="text-text-mute mb-4">A visualization tool for complex business metrics, featuring
+                            interactive D3.js charts.</p>
+                        <ul class="flex flex-wrap gap-2 text-sm">
+                            <li class="bg-background border border-primary text-primary px-3 py-1 rounded-full">Angular
+                            </li>
+                            <li class="bg-background border border-primary text-primary px-3 py-1 rounded-full">Python
+                                (Flask)</li>
+                            <li class="bg-background border border-primary text-primary px-3 py-1 rounded-full">
+                                PostgreSQL</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- --- Skills Section (Unchanged) --- -->
+        <section id="skills" class="py-16 px-4 sm:px-6 lg:px-8 border-t border-secondary">
+            <h2 class="text-4xl font-bold text-center mb-12">My Full-Stack Expertise</h2>
+
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Frontend -->
+                <div class="text-center p-6 bg-secondary rounded-xl shadow-lg border-t-4 border-primary/70">
+                    <svg class="w-12 h-12 text-primary mx-auto mb-4" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M10 20l4-16m4 4l4 4-4 4M6 4l-4 4 4 4"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-3">Frontend</h3>
+                    <p class="text-text-mute">React, Angular, TypeScript, modern responsive design.
+                    </p>
+                </div>
+                <!-- Backend -->
+                <div class="text-center p-6 bg-secondary rounded-xl shadow-lg border-t-4 border-primary/70">
+                    <svg class="w-12 h-12 text-primary mx-auto mb-4" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9.75 17L15 20.25V3.75L9.75 7V17Z"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-3">Backend</h3>
+                    <p class="text-text-mute">Node.js (Express) and Python .</p>
+                </div>
+                <!-- Database -->
+                <div class="text-center p-6 bg-secondary rounded-xl shadow-lg border-t-4 border-primary/70">
+                    <svg class="w-12 h-12 text-primary mx-auto mb-4" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 7v10m0 0h16M4 17v-4m0 4h16m0 0V7m0 10v-4m0 4H4m16 0v-4"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-3">Database</h3>
+                    <p class="text-text-mute"> MongoDB, MySQL
+                      .</p>
+                </div>
+                <!-- DevOps/Cloud -->
+                <div class="text-center p-6 bg-secondary rounded-xl shadow-lg border-t-4 border-primary/70">
+                    <svg class="w-12 h-12 text-primary mx-auto mb-4" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2M5 21H3"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-3">DevOps & Cloud</h3>
+                    <p class="text-text-mute"> Git version control.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- --- Contact Section (Social Hub Only) --- -->
+        <section id="contact" class="py-16 px-4 sm:px-6 lg:px-8 border-t border-secondary">
+            <h2 class="text-4xl font-bold text-center mb-12 text-primary">Let's Connect & Collaborate</h2>
+
+            <!-- Main contact container: Now only shows the Social Hub, reduced width for better centering -->
+            <div class="max-w-xl mx-auto bg-secondary/80 p-8 md:p-12 rounded-2xl shadow-2xl border border-primary/20">
+
+                <!-- Social Media & Direct Links (Simplified and Centered) -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-text-light text-center">Social Hub</h3>
+                    <p class="text-text-mute mb-8 text-sm text-center">Find me across the web for quick communication or
+                        collaboration.</p>
+
+                    <!-- List of Social Media Links with full text labels (Inner container ensures links don't stretch too wide) -->
+                    <div class="space-y-4 max-w-sm mx-auto">
+
+                        <!-- Link 1: LinkedIn -->
+                        <!-- *** UPDATE YOUR LINK HERE *** -->
+                        <a href="https://www.linkedin.com/in/tewodros-hulgizie-aa70b838b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                            target="_blank"
+                            class="flex items-center justify-center space-x-4 p-3 rounded-lg hover:bg-background transition duration-300 cursor-pointer">
+                            <!-- LinkedIn SVG -->
+                            <svg class="w-7 h-7 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.564-4 0v5.604h-3v-11h3v1.765c1.395-2.585 7-2.761 7 2.476v6.759z" />
+                            </svg>
+                            <span class="text-lg font-medium hover:text-primary">LinkedIn</span>
+                        </a>
+
+                        <!-- Link 2: Instagram -->
+                        <!-- *** UPDATE YOUR LINK HERE *** -->
+                        <a href="https://www.instagram.com/tovitaura?igsh=MWw0d2FvZDQ3aTJ0" target="_blank"
+                            class="flex items-center justify-center space-x-4 p-3 rounded-lg hover:bg-background transition duration-300 cursor-pointer">
+                            <!-- Instagram SVG -->
+                            <svg class="w-7 h-7 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.013 4.85.074 1.341.067 2.25.293 3.045.626.852.361 1.57.855 2.221 1.506.65.651 1.144 1.369 1.505 2.222.333.795.559 1.704.626 3.044.06.843.073 1.223.073 4.85s-.013 4.007-.074 4.85c-.067 1.341-.293 2.25-.626 3.045-.361.852-.855 1.57-1.506 2.221-.651.65-.951.876-2.222 1.505-1.127.333-1.636.559-4.85.626-3.204.06-3.584.073-4.85.073s-1.646-.013-2.987-.074c-1.341-.067-2.25-.293-3.045-.626-.852-.361-1.57-.855-2.221-1.506-.65-.651-1.144-1.369-1.505-2.222-.333-.795-.559-1.704-.626-3.044-.06-.843-.073-1.223-.073-4.85s.013-4.007.074-4.85c.067-1.341.293-2.25.626-3.045.361-.852.855-1.57 1.506-2.221.65-.651 1.369-1.144 2.222-1.505.795-.333 1.704-.559 3.044-.626.843-.06 1.223-.073 4.85-.073zm0-2.163c-3.259 0-3.667.014-4.947.075-1.378.068-2.36.3-3.218.659-.844.354-1.547.857-2.115 1.424-.567.567-1.07 1.27-1.424 2.115-.359.858-.591 1.84-.659 3.218-.061 1.28-.075 1.688-.075 4.947s.014 3.667.075 4.947c.068 1.378.3 2.36.659 3.218.354.844.857 1.547 1.424 2.115.567.567 1.27 1.07 2.115 1.424.858.359 1.84.591 3.218.659 1.28.061 1.688.075 4.947.075s3.667-.014 4.947-.075c1.378-.068 2.36-.3 3.218-.659.844-.354.857 1.547 1.424 2.115-.567-.567-1.27-1.07-2.115-1.424-.858-.359-1.84-.591-3.218-.659-1.28-.061-1.688-.075-4.947-.075zm0 5.836c-2.846 0-5.164 2.318-5.164 5.164s2.318 5.164 5.164 5.164 5.164-2.318 5.164-5.164-2.318-5.164-5.164-5.164zm0 8.327c-1.745 0-3.164-1.419-3.164-3.164s1.419-3.164 3.164-3.164 3.164 1.419 3.164 3.164-1.419 3.164-3.164 3.164zm5.889-7.973c.579 0 1.049-.47 1.049-1.049s-.47-1.049-1.049-1.049-1.049.47-1.049 1.049.47 1.049 1.049 1.049z" />
+                            </svg>
+                            <span class="text-lg font-medium hover:text-primary">Instagram</span>
+                        </a>
+
+                        <!-- Link 3: GitHub -->
+                        <!-- *** UPDATE YOUR LINK HERE *** -->
+                        <a href="https://github.com/teddy12-design" target="_blank"
+                            class="flex items-center justify-center space-x-4 p-3 rounded-lg hover:bg-background transition duration-300 cursor-pointer">
+                            <!-- GitHub SVG -->
+                            <svg class="w-7 h-7 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.809 1.305 3.493.998.108-.77.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.305-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.871.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.923.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.564 21.802 24 17.306 24 12 24 5.373 18.627 0 12 0z" />
+                            </svg>
+                            <span class="text-lg font-medium hover:text-primary">GitHub</span>
+                        </a>
+
+                        <!-- Link 4: Email (Added explicit link) -->
+                        <!-- *** UPDATE YOUR EMAIL HERE *** -->
+                        <a href="mailto:tewodroshulgizie@gmail.com"
+                            class="flex items-center justify-center space-x-4 p-3 rounded-lg hover:bg-background transition duration-300 cursor-pointer">
+                            <!-- Email SVG -->
+                            <svg class="w-7 h-7 text-primary flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-18 4v7a2 2 0 002 2h14a2 2 0 002-2v-7"></path>
+                            </svg>
+                            <span class="text-lg font-medium hover:text-primary">Email Me</span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer (Only LinkedIn remains) -->
+    <footer class="bg-secondary border-t border-secondary/50 mt-12">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 text-center">
+
+            <!-- Social Media Links in Footer - All set up with placeholder links -->
+            <div class="flex justify-center space-x-6 mb-4">
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/tewodros-hulgizie-aa70b838b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    target="_blank" class="text-text-light hover:text-primary transition duration-300 cursor-pointer"
+                    aria-label="LinkedIn Profile">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.564-4 0v5.604h-3v-11h3v1.765c1.395-2.585 7-2.761 7 2.476v6.759z" />
+                    </svg>
+                </a>
+                <!-- GitHub (Re-added) -->
+                <a href="https://github.com/teddy12-design" target="_blank"
+                    class="text-text-light hover:text-primary transition duration-300 cursor-pointer"
+                    aria-label="GitHub Profile">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.809 1.305 3.493.998.108-.77.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.305-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.871.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.923.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.564 21.802 24 17.306 24 12 24 5.373 18.627 0 12 0z" />
+                    </svg>
+                </a>
+                <!-- Instagram (Re-added) -->
+                <a href="https://www.instagram.com/tovitaura?igsh=MWw0d2FvZDQ3aTJ0" target="_blank"
+                    class="text-text-light hover:text-primary transition duration-300 cursor-pointer"
+                    aria-label="Instagram Profile">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.013 4.85.074 1.341.067 2.25.293 3.045.626.852.361 1.57.855 2.221 1.506.65.651 1.144 1.369 1.505 2.222.333.795.559 1.704.626 3.044.06.843.073 1.223.073 4.85s-.013 4.007-.074 4.85c-.067 1.341-.293 2.25-.626 3.045-.361.852-.855 1.57-1.506 2.221-.651.65-.951.876-2.222 1.505-1.127.333-1.636.559-4.85.626-3.204.06-3.584.073-4.85.073s-1.646-.013-2.987-.074c-1.341-.067-2.25-.293-3.045-.626-.852-.361-1.57-.855-2.221-1.506-.65-.651-1.144-1.369-1.505-2.222-.333-.795-.559-1.704-.626-3.044-.06-.843-.073-1.223-.073-4.85s.013-4.007.074-4.85c.067-1.341.293-2.25.626-3.045.361-.852.855-1.57 1.506-2.221.65-.651 1.369-1.144 2.222-1.505.795-.333 1.704-.559 3.044-.626.843-.06 1.223-.073 4.85-.073zm0-2.163c-3.259 0-3.667.014-4.947.075-1.378.068-2.36.3-3.218.659-.844.354-1.547.857-2.115 1.424-.567.567-1.07 1.27-1.424 2.115-.359.858-.591 1.84-.659 3.218-.061 1.28-.075 1.688-.075 4.947s.014 3.667.075 4.947c.068 1.378.3 2.36.659 3.218.354.844.857 1.547 1.424 2.115.567.567 1.27 1.07 2.115 1.424.858.359 1.84.591 3.218.659 1.28.061 1.688.075 4.947.075s3.667-.014 4.947-.075c1.378-.068 2.36-.3 3.218-.659.844-.354.857 1.547 1.424 2.115-.567-.567-1.27-1.07-2.115-1.424-.858-.359-1.84-.591-3.218-.659-1.28-.061-1.688-.075-4.947-.075zm0 5.836c-2.846 0-5.164 2.318-5.164 5.164s2.318 5.164 5.164 5.164 5.164-2.318 5.164-5.164-2.318-5.164-5.164-5.164zm0 8.327c-1.745 0-3.164-1.419-3.164-3.164s1.419-3.164 3.164-3.164 3.164 1.419 3.164 3.164-1.419 3.164-3.164 3.164zm5.889-7.973c.579 0 1.049-.47 1.049-1.049s-.47-1.049-1.049-1.049-1.049.47-1.049 1.049.47 1.049 1.049 1.049z" />
+                    </svg>
+                </a>
+            </div>
+
+            <p class="text-text-mute text-sm">
+                &copy; 2025 Tewodros Hulgizie's Portfolio. Built with Tailwind CSS.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for Mobile Menu Toggling
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = mobileMenu.querySelectorAll('a');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Form submission handler was removed as the contact form was deleted.
+    </script>
+</body>
+
+</html>
